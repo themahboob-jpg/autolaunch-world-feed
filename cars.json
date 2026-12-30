@@ -28,12 +28,30 @@
         "Up to 681 hp in Max version"
       ],
       "colors": [
-        {"name": "Emerald Green", "hex": "#1F5C4D"},
-        {"name": "Titanium Silver", "hex": "#B9BEC4"},
-        {"name": "Lava Orange", "hex": "#D96C27"},
-        {"name": "Obsidian Black", "hex": "#101216"},
-        {"name": "Pearl White", "hex": "#F2F3F4"},
-        {"name": "Aqua Blue", "hex": "#3E7CB1"}
+        {
+          "name": "Emerald Green",
+          "hex": "#1F5C4D"
+        },
+        {
+          "name": "Titanium Silver",
+          "hex": "#B9BEC4"
+        },
+        {
+          "name": "Lava Orange",
+          "hex": "#D96C27"
+        },
+        {
+          "name": "Obsidian Black",
+          "hex": "#101216"
+        },
+        {
+          "name": "Pearl White",
+          "hex": "#F2F3F4"
+        },
+        {
+          "name": "Aqua Blue",
+          "hex": "#3E7CB1"
+        }
       ],
       "badge": "★ Best Value Electric SUV",
       "chinese": true,
@@ -65,12 +83,30 @@
         "One of the cheapest new EVs in Europe"
       ],
       "colors": [
-        {"name": "Arctic White", "hex": "#F2F3F4"},
-        {"name": "Cosmos Black", "hex": "#101216"},
-        {"name": "Atlantis Grey", "hex": "#6E757D"},
-        {"name": "Surf Blue", "hex": "#5B8DB8"},
-        {"name": "Lime Green", "hex": "#8FAE3B"},
-        {"name": "Coral Pink", "hex": "#E58AA5"}
+        {
+          "name": "Arctic White",
+          "hex": "#F2F3F4"
+        },
+        {
+          "name": "Cosmos Black",
+          "hex": "#101216"
+        },
+        {
+          "name": "Atlantis Grey",
+          "hex": "#6E757D"
+        },
+        {
+          "name": "Surf Blue",
+          "hex": "#5B8DB8"
+        },
+        {
+          "name": "Lime Green",
+          "hex": "#8FAE3B"
+        },
+        {
+          "name": "Coral Pink",
+          "hex": "#E58AA5"
+        }
       ],
       "badge": "★ Cheapest New EV",
       "chinese": true,
@@ -102,16 +138,89 @@
         "Premium family cabin, five seats"
       ],
       "colors": [
-        {"name": "Pearl White", "hex": "#F0EFEA"},
-        {"name": "Obsidian Black", "hex": "#101216"},
-        {"name": "Silver Metallic", "hex": "#C0C6CC"},
-        {"name": "Deep Green", "hex": "#1F4D3A"},
-        {"name": "Baby Blue", "hex": "#7E93A8"},
-        {"name": "Grey Metallic", "hex": "#767C84"}
+        {
+          "name": "Pearl White",
+          "hex": "#F0EFEA"
+        },
+        {
+          "name": "Obsidian Black",
+          "hex": "#101216"
+        },
+        {
+          "name": "Silver Metallic",
+          "hex": "#C0C6CC"
+        },
+        {
+          "name": "Deep Green",
+          "hex": "#1F4D3A"
+        },
+        {
+          "name": "Baby Blue",
+          "hex": "#7E93A8"
+        },
+        {
+          "name": "Grey Metallic",
+          "hex": "#767C84"
+        }
       ],
       "badge": "★ Best Range-Extender SUV",
       "chinese": true,
       "electric": false,
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "Denza Z",
+      "brand": "Denza",
+      "model": "Z",
+      "year": 2026,
+      "type": "EV",
+      "price": "From ~$80,600 (China, approx.)",
+      "engine": "Electric, tri-motor, 76 kWh Blade Battery (LFP)",
+      "power": "1,582 hp",
+      "torque": "~915 lb-ft",
+      "transmission": "Single-speed",
+      "drivetrain": "AWD",
+      "economy": "~336 mi CLTC range (Coupe, max)",
+      "accel": "~2.25 s (Coupe); ~1.96 s (Racing)",
+      "seats": "4",
+      "official": "https://www.denza.com",
+      "wiki": "Denza_Z",
+      "imageQuery": "Denza Z electric supercar",
+      "features": [
+        "BYD premium brand Denza's first electric supercar, launched in China 29 Dec 2026",
+        "Tri-motor AWD: one front motor, two rear motors",
+        "1,500 kW flash charging, 10-70% in about 5 minutes (claimed)",
+        "Racing version holds the Nürburgring production-EV lap record"
+      ],
+      "colors": [
+        {
+          "name": "Le Mans Blue",
+          "hex": "#1B3A6B"
+        },
+        {
+          "name": "Silverstone Silver",
+          "hex": "#C0C6CC"
+        },
+        {
+          "name": "Nocturne Purple",
+          "hex": "#3B2A4A"
+        },
+        {
+          "name": "Riviera Blue",
+          "hex": "#2E6DA4"
+        },
+        {
+          "name": "Phantom Black Matte",
+          "hex": "#101216"
+        },
+        {
+          "name": "Monaco Red",
+          "hex": "#A31621"
+        }
+      ],
+      "badge": "★ Nürburgring Record EV",
+      "chinese": true,
+      "electric": true,
       "addedDate": "2026-12-30"
     }
   ]
