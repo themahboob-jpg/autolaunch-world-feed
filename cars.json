@@ -1,0 +1,118 @@
+{
+  "feedVersion": 1,
+  "updated": "2026-12-30",
+  "note": "AutoLaunch World online car feed. Prices/specs are approximate global figures in USD. English only. A car with a new id is added to the app; a car with an existing id (Brand Model) overrides the built-in entry.",
+  "cars": [
+    {
+      "id": "Xiaomi YU7",
+      "brand": "Xiaomi",
+      "model": "YU7",
+      "year": 2025,
+      "type": "EV",
+      "price": "From ~$35,000 (China, approx.)",
+      "engine": "Electric, 96.3 / 101.7 kWh battery",
+      "power": "315–681 hp (Max)",
+      "torque": "389–639 lb-ft",
+      "transmission": "Single-speed",
+      "drivetrain": "RWD / AWD",
+      "economy": "~516 mi CLTC range (max)",
+      "accel": "~3.23 s (Max)",
+      "seats": "5",
+      "official": "https://www.mi.com/global/",
+      "wiki": "Xiaomi_YU7",
+      "imageQuery": "Xiaomi YU7 electric SUV",
+      "features": [
+        "Xiaomi's first SUV, Tesla Model Y rival from China",
+        "800V platform, very fast charging",
+        "HyperOS smart cockpit with phone/home integration",
+        "Up to 681 hp in Max version"
+      ],
+      "colors": [
+        {"name": "Emerald Green", "hex": "#1F5C4D"},
+        {"name": "Titanium Silver", "hex": "#B9BEC4"},
+        {"name": "Lava Orange", "hex": "#D96C27"},
+        {"name": "Obsidian Black", "hex": "#101216"},
+        {"name": "Pearl White", "hex": "#F2F3F4"},
+        {"name": "Aqua Blue", "hex": "#3E7CB1"}
+      ],
+      "badge": "★ Best Value Electric SUV",
+      "chinese": true,
+      "electric": true,
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "BYD Dolphin Surf",
+      "brand": "BYD",
+      "model": "Dolphin Surf",
+      "year": 2025,
+      "type": "EV",
+      "price": "From ~$24,000 (Europe, approx.)",
+      "engine": "Electric, 30 / 43.2 kWh Blade Battery",
+      "power": "87–154 hp",
+      "torque": "129–162 lb-ft",
+      "transmission": "Single-speed",
+      "drivetrain": "FWD",
+      "economy": "~200 mi WLTP range (max)",
+      "accel": "~9.1 s (Comfort)",
+      "seats": "4–5",
+      "official": "https://www.byd.com",
+      "wiki": "BYD_Seagull",
+      "imageQuery": "BYD Dolphin Surf Seagull electric",
+      "features": [
+        "Small city electric car (Seagull in China)",
+        "Blade Battery (LFP) safety design",
+        "Vehicle-to-load power outlet",
+        "One of the cheapest new EVs in Europe"
+      ],
+      "colors": [
+        {"name": "Arctic White", "hex": "#F2F3F4"},
+        {"name": "Cosmos Black", "hex": "#101216"},
+        {"name": "Atlantis Grey", "hex": "#6E757D"},
+        {"name": "Surf Blue", "hex": "#5B8DB8"},
+        {"name": "Lime Green", "hex": "#8FAE3B"},
+        {"name": "Coral Pink", "hex": "#E58AA5"}
+      ],
+      "badge": "★ Cheapest New EV",
+      "chinese": true,
+      "electric": true,
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "Li Auto L6",
+      "brand": "Li Auto",
+      "model": "L6",
+      "year": 2026,
+      "type": "Hybrid",
+      "price": "From ~$36,900 (China, approx.)",
+      "engine": "Range-extender: 1.5L turbo generator + dual motors, 51 kWh battery",
+      "power": "402 hp (combined)",
+      "torque": "390 lb-ft",
+      "transmission": "Single-speed (electric drive)",
+      "drivetrain": "AWD",
+      "economy": "~186 mi electric CLTC, ~777 mi combined CLTC (approx.)",
+      "accel": "~5.4 s",
+      "seats": "5",
+      "official": "https://www.lixiang.com",
+      "wiki": "Li_L6",
+      "imageQuery": "Li Auto L6 SUV",
+      "features": [
+        "Extended-range electric SUV from China",
+        "Long electric-only range plus petrol generator for trips",
+        "Large 29-inch 6K dashboard display (2026 model)",
+        "Premium family cabin, five seats"
+      ],
+      "colors": [
+        {"name": "Pearl White", "hex": "#F0EFEA"},
+        {"name": "Obsidian Black", "hex": "#101216"},
+        {"name": "Silver Metallic", "hex": "#C0C6CC"},
+        {"name": "Deep Green", "hex": "#1F4D3A"},
+        {"name": "Baby Blue", "hex": "#7E93A8"},
+        {"name": "Grey Metallic", "hex": "#767C84"}
+      ],
+      "badge": "★ Best Range-Extender SUV",
+      "chinese": true,
+      "electric": false,
+      "addedDate": "2026-12-30"
+    }
+  ]
+}
