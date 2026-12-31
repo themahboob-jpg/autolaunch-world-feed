@@ -1,6 +1,6 @@
 {
   "feedVersion": 1,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "note": "AutoLaunch World online car feed. Prices/specs are approximate global figures in USD. English only. A car with a new id is added to the app; a car with an existing id (Brand Model) overrides the built-in entry.",
   "cars": [
     {
@@ -222,6 +222,104 @@
       "chinese": true,
       "electric": true,
       "addedDate": "2026-12-30"
+    },
+    {
+      "id": "Chery Arrizo 7",
+      "brand": "Chery",
+      "model": "Arrizo 7",
+      "year": 2027,
+      "type": "Sedan",
+      "price": "From ~$11,000 (China, approx.)",
+      "engine": "1.5L turbo petrol (Kunpeng)",
+      "power": "154 hp",
+      "torque": "173 lb-ft",
+      "transmission": "6-speed wet dual-clutch",
+      "drivetrain": "FWD",
+      "economy": "~38 mpg combined (WLTC, approx.)",
+      "accel": "Not announced yet",
+      "seats": "5",
+      "official": "https://www.cheryinternational.com",
+      "wiki": "Chery_Arrizo_7",
+      "imageQuery": "Chery Arrizo 7 2027 sedan China",
+      "features": [
+        "All-new Arrizo 7 family sedan launched in China 28 Dec 2026, nameplate returns after 8 years",
+        "15.6-inch 2.5K touchscreen with Snapdragon 8155 on higher trims",
+        "505-litre boot, 33 cabin storage spaces, six airbags standard",
+        "Plug-in hybrid C-DM version announced to follow"
+      ],
+      "colors": [
+        {
+          "name": "Tromso Polar Night Blue",
+          "hex": "#1E3A5F"
+        },
+        {
+          "name": "Graphite Black",
+          "hex": "#101216"
+        },
+        {
+          "name": "Deep Space Grey",
+          "hex": "#4A4F55"
+        },
+        {
+          "name": "Diamond Silver",
+          "hex": "#C0C6CC"
+        },
+        {
+          "name": "Pearl White",
+          "hex": "#F2F3F4"
+        }
+      ],
+      "badge": "★ Budget Family Sedan",
+      "chinese": true,
+      "electric": false,
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "Wuling Starlight EV",
+      "brand": "Wuling",
+      "model": "Starlight EV",
+      "year": 2026,
+      "type": "EV",
+      "price": "From ~$31,000 (Malaysia, approx.)",
+      "engine": "Electric, 69.2 kWh LFP Magic Battery",
+      "power": "201 hp",
+      "torque": "229 lb-ft",
+      "transmission": "Single-speed",
+      "drivetrain": "FWD",
+      "economy": "~336 mi CLTC range",
+      "accel": "~8.0 s (tested, approx.)",
+      "seats": "7",
+      "official": "https://www.tqwuling.my",
+      "wiki": "Wuling_Starlight_730",
+      "imageQuery": "Wuling Starlight EV electric MPV Malaysia",
+      "features": [
+        "Seven-seat electric MPV, bookings opened in Malaysia 29 Dec 2026 at an estimated price",
+        "Dual powered sliding doors and ventilated second-row captain seats (2-2-3 layout)",
+        "DC fast charging 30-80% in about 20 minutes (claimed)",
+        "Also sold as Wuling Darion and Starlight 730 in other markets"
+      ],
+      "colors": [
+        {
+          "name": "Stardust Gold",
+          "hex": "#B08D57"
+        },
+        {
+          "name": "Moonlight Silver",
+          "hex": "#C0C6CC"
+        },
+        {
+          "name": "Lunar White",
+          "hex": "#F2F3F4"
+        },
+        {
+          "name": "Starry Black",
+          "hex": "#101216"
+        }
+      ],
+      "badge": "★ Affordable 7-Seat Electric MPV",
+      "chinese": true,
+      "electric": true,
+      "addedDate": "2026-12-31"
     }
   ]
 }
