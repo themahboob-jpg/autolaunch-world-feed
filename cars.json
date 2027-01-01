@@ -1,6 +1,6 @@
 {
   "feedVersion": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "note": "AutoLaunch World online car feed. Prices/specs are approximate global figures in USD. English only. A car with a new id is added to the app; a car with an existing id (Brand Model) overrides the built-in entry.",
   "cars": [
     {
@@ -320,6 +320,116 @@
       "chinese": true,
       "electric": true,
       "addedDate": "2026-12-31"
+    },
+    {
+      "id": "Changan CS75 Plus Hybrid",
+      "brand": "Changan",
+      "model": "CS75 Plus Hybrid",
+      "year": 2027,
+      "type": "Hybrid",
+      "price": "From ~$14,900 (China, approx.)",
+      "engine": "Blue Whale HEV: 1.5L turbo petrol + electric motor, 1.8 kWh battery (non-plug-in)",
+      "power": "148 hp engine + 241 hp motor",
+      "torque": "214 lb-ft (motor)",
+      "transmission": "Dedicated hybrid transmission (DHT)",
+      "drivetrain": "FWD",
+      "economy": "~50 mpg combined (WLTC, approx.)",
+      "accel": "~7.8 s",
+      "seats": "5",
+      "official": "https://www.changan.com.cn",
+      "wiki": "Changan_CS75_Plus",
+      "imageQuery": "Changan CS75 Plus Hybrid 2027 SUV",
+      "features": [
+        "2027 CS75 Plus Blue Whale hybrid launched in China 29 Dec 2026, from 99,900 yuan",
+        "Non-plug-in hybrid: no charging cable needed, fuel-station refuelling only",
+        "Triple-screen cabin with front passenger leg rest and rear seat ventilation/heating/massage on higher trims",
+        "725-litre boot, expanding to 1,620 litres with rear seats folded"
+      ],
+      "colors": [
+        {
+          "name": "Andes Grey",
+          "hex": "#6E757D"
+        },
+        {
+          "name": "Atomic Grey",
+          "hex": "#4A4F55"
+        },
+        {
+          "name": "Noble Black",
+          "hex": "#101216"
+        },
+        {
+          "name": "Crystal White",
+          "hex": "#F2F3F4"
+        },
+        {
+          "name": "Sky Blue",
+          "hex": "#5B8DB8"
+        },
+        {
+          "name": "Moonlight Silver Grey",
+          "hex": "#C0C6CC"
+        }
+      ],
+      "badge": "★ Best Value Hybrid SUV",
+      "chinese": true,
+      "electric": false,
+      "addedDate": "2027-01-01"
+    },
+    {
+      "id": "Chery Tiggo 8",
+      "brand": "Chery",
+      "model": "Tiggo 8",
+      "year": 2027,
+      "type": "SUV",
+      "price": "From ~$14,900 (China, approx.)",
+      "engine": "1.6L Kunpeng turbo petrol",
+      "power": "197 hp",
+      "torque": "229 lb-ft",
+      "transmission": "7-speed wet dual-clutch",
+      "drivetrain": "FWD",
+      "economy": "~33 mpg combined (WLTC, approx.)",
+      "accel": "Not announced yet",
+      "seats": "5",
+      "official": "https://www.cheryinternational.com",
+      "wiki": "Chery_Tiggo_8",
+      "imageQuery": "Chery Tiggo 8 2027 fifth generation SUV",
+      "features": [
+        "2027 fifth-generation Tiggo 8 launched in China 31 Dec 2026, guide price from 99,900 yuan",
+        "Two front-face styles to choose from: Tiger (steady) and Leopard (dynamic)",
+        "15.6-inch 2.5K touchscreen with Snapdragon 8155 standard across the range",
+        "Large five-seat family SUV, 2,825 mm wheelbase, runs on regular 92-octane petrol"
+      ],
+      "colors": [
+        {
+          "name": "Yanlan Dai Misty Grey-Green",
+          "hex": "#7A8B7F"
+        },
+        {
+          "name": "Khaki White",
+          "hex": "#EDEAE2"
+        },
+        {
+          "name": "Carbon Crystal Black",
+          "hex": "#101216"
+        },
+        {
+          "name": "Aurora Green",
+          "hex": "#2E6B4F"
+        },
+        {
+          "name": "Sea Blue",
+          "hex": "#2E5A88"
+        },
+        {
+          "name": "Bamboo Grey",
+          "hex": "#767C84"
+        }
+      ],
+      "badge": "★ Budget Family SUV",
+      "chinese": true,
+      "electric": false,
+      "addedDate": "2027-01-01"
     }
   ]
 }
