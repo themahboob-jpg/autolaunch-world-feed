@@ -1,6 +1,6 @@
 {
   "feedVersion": 1,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "note": "AutoLaunch World online car feed. Prices/specs are approximate global figures in USD. English only. A car with a new id is added to the app; a car with an existing id (Brand Model) overrides the built-in entry.",
   "cars": [
     {
@@ -430,6 +430,57 @@
       "chinese": true,
       "electric": false,
       "addedDate": "2027-01-01"
+    },
+    {
+      "id": "Jaecoo J6T REEV",
+      "brand": "Jaecoo",
+      "model": "J6T REEV",
+      "year": 2027,
+      "type": "Hybrid",
+      "price": "From ~$36,200 (Pakistan, approx.)",
+      "engine": "Range-extender: 1.5L turbo petrol generator + electric motor, 33.67 kWh LFP battery",
+      "power": "248 hp",
+      "torque": "221 lb-ft",
+      "transmission": "Single-speed (electric drive)",
+      "drivetrain": "RWD / AWD",
+      "economy": "~101 mi electric WLTP, ~423 mi combined WLTP (approx.)",
+      "accel": "~7.9 s",
+      "seats": "5",
+      "official": "https://omodajaecoo.pk",
+      "wiki": "ICar_03",
+      "imageQuery": "Jaecoo J6T REEV range extender SUV",
+      "features": [
+        "Range-extender version of the boxy Jaecoo J6 electric SUV, launched 1 Jan 2027 (Chery's Jaecoo export brand)",
+        "Petrol engine only generates electricity; wheels are always driven electrically",
+        "100 kW DC fast charging, 30-80% in about 20 minutes (claimed), plus 6 kW vehicle-to-load",
+        "15.6-inch touchscreen, 540-degree camera, six airbags, 215 mm ground clearance"
+      ],
+      "colors": [
+        {
+          "name": "Auroral Green",
+          "hex": "#2E6B4F"
+        },
+        {
+          "name": "Khaki White",
+          "hex": "#EDEAE2"
+        },
+        {
+          "name": "Carbon Crystal Black",
+          "hex": "#101216"
+        },
+        {
+          "name": "Golden Sand Yellow",
+          "hex": "#C9A227"
+        },
+        {
+          "name": "Slate Gray",
+          "hex": "#6E757D"
+        }
+      ],
+      "badge": "★ Boxy Range-Extender SUV",
+      "chinese": true,
+      "electric": false,
+      "addedDate": "2027-01-02"
     }
   ]
 }
